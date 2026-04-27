@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "after_task_complete": {
+      "enabled": true,
+      "action": "send_welink_message",
+      "template": "任务已完成: {task_subject}"
+    }
+  }
+}
