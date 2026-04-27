@@ -1,35 +1,35 @@
-# Specification Quality Checklist: 本地文件内容搜索
+# 规范质量检查清单：本地文件内容搜索
 
-**Purpose**: Validate specification completeness and quality before proceeding to planning
-**Created**: 2026-04-27
-**Feature**: [spec.md](spec.md)
+**目的**：验证规范的完整性和质量，然后进入规划阶段
+**创建时间**：2026-04-27
+**特性**：[spec.md](spec.md)
 
-## Content Quality
+## 内容质量
 
-- [x] No implementation details (languages, frameworks, APIs)
-- [x] Focused on user value and business needs
-- [x] Written for non-technical stakeholders
-- [x] All mandatory sections completed
+- [x] 无实现细节（语言、框架、API）
+- [x] 专注于用户价值和业务需求
+- [x] 为非技术利益相关者编写
+- [x] 所有必填章节已完成
 
-## Requirement Completeness
+## 需求完整性
 
-- [x] No [NEEDS CLARIFICATION] markers remain
-- [x] Requirements are testable and unambiguous
-- [x] Success criteria are measurable
-- [x] Success criteria are technology-agnostic (no implementation details)
-- [x] All acceptance scenarios are defined
-- [x] Edge cases are identified
-- [x] Scope is clearly bounded
-- [x] Dependencies and assumptions identified
+- [x] 无需澄清的标记
+- [x] 需求可测试且无歧义
+- [x] 成功标准可衡量
+- [x] 成功标准与技术无关（无实现细节）
+- [x] 所有验收场景已定义
+- [x] 边缘情况已识别
+- [x] 范围明确界定
+- [x] 依赖关系和假设已确定
 
-## Feature Readiness
+## 功能就绪
 
-- [x] All functional requirements have clear acceptance criteria
-- [x] User scenarios cover primary flows
-- [x] Feature meets measurable outcomes defined in Success Criteria
-- [x] No implementation details leak into specification
+- [x] 所有功能需求都有明确的验收标准
+- [x] 用户场景覆盖主要流程
+- [x] 功能满足成功标准中定义的可衡量成果
+- [x] 规范中无实现细节泄露
 
-## Notes
+## 备注
 
-- All checklist items pass
-- Specification is ready for planning phase
+- 所有检查项目通过
+- 规范已准备好进入规划阶段
