@@ -1,15 +1,17 @@
 {
   "hooks": {
-    "after_task_complete": {
-      "enabled": true,
-      "action": "send_welink_message",
-      "template": "任务已完成: {task_subject}"
-    },
-    "after_task_complete": {
-      "enabled": true,
-      "action": "git_auto_commit",
-      "template": "feat: 任务完成 - {task_subject}"
-    }
+    "after_task_complete": [
+      {
+        "enabled": true,
+        "action": "send_welink_message",
+        "template": "任务已完成: {task_subject}"
+      },
+      {
+        "enabled": true,
+        "action": "git_auto_commit",
+        "template": "feat: 任务完成 - {task_subject}"
+      }
+    ]
   },
   "localization": {
     "language": "zh-CN",
