@@ -28,12 +28,12 @@ description: "任务列表模板用于功能实现"
 
 **目的**：项目初始化和基础结构
 
-- [ ] T001 初始化 Electron + Angular 项目（Angular 20+），使用 electron-forge 或类似工具
-- [ ] T002 [P] 配置 TypeScript 编译选项和路径别名
-- [ ] T003 [P] 配置 ESLint 和 Prettier 代码规范
-- [ ] T004 配置 DesignToken 样式文件和 CSS 变量
-- [ ] T005 配置 Jest 单元测试框架
-- [ ] T006 配置 Cypress 端到端测试框架
+- [x] T001 初始化 Electron + Angular 项目（Angular 20+），使用 electron-forge 或类似工具
+- [x] T002 [P] 配置 TypeScript 编译选项和路径别名
+- [x] T003 [P] 配置 ESLint 和 Prettier 代码规范
+- [x] T004 配置 DesignToken 样式文件和 CSS 变量
+- [x] T005 配置 Jest 单元测试框架
+- [x] T006 配置 Cypress 端到端测试框架
 
 ---
 
@@ -43,14 +43,14 @@ description: "任务列表模板用于功能实现"
 
 **⚠️ 关键**：在完成此阶段之前无法开始用户故事工作
 
-- [ ] T007 [P] 创建 Electron 主进程入口 src/main/index.ts
-- [ ] T008 [P] 创建预加载脚本 src/preload/index.ts
-- [ ] T009 配置 Angular 渲染进程基础结构
-- [ ] T010 设置 Electron 和 Angular 的 IPC 通信机制
-- [ ] T011 创建搜索服务的基础架构（主进程端）
-- [ ] T012 配置 tinyui 组件库集成
-- [ ] T013 创建 DesignToken 样式主题文件
-- [ ] T014 配置日志系统（主进程和渲染进程）
+- [x] T007 [P] 创建 Electron 主进程入口 src/main/index.ts
+- [x] T008 [P] 创建预加载脚本 src/preload/index.ts
+- [x] T009 配置 Angular 渲染进程基础结构
+- [x] T010 设置 Electron 和 Angular 的 IPC 通信机制
+- [x] T011 创建搜索服务的基础架构（主进程端）
+- [x] T012 配置 tinyui 组件库集成
+- [x] T013 创建 DesignToken 样式主题文件
+- [x] T014 配置日志系统（主进程和渲染进程）
 
 **检查点**：基础就绪 - 用户故事实现可以开始
 
@@ -68,48 +68,48 @@ description: "任务列表模板用于功能实现"
 
 #### 3.1 测试任务 - 搜索对话框
 
-- [ ] T015 [P] [US1] 单元测试：创建搜索对话框组件的测试文件 tests/unit/search-dialog.component.spec.ts
-- [ ] T016 [US1] 单元测试：验证搜索对话框可以打开和关闭
-- [ ] T017 [US1] 单元测试：验证对话框初始化时显示空状态
+- [x] T015 [P] [US1] 单元测试：创建搜索对话框组件的测试文件 tests/unit/search-dialog.component.spec.ts
+- [x] T016 [US1] 单元测试：验证搜索对话框可以打开和关闭
+- [x] T017 [US1] 单元测试：验证对话框初始化时显示空状态
 
 #### 3.2 测试任务 - 关键词输入
 
-- [ ] T018 [P] [US1] 单元测试：创建关键词输入组件的测试文件 tests/unit/keyword-input.component.spec.ts
-- [ ] T019 [US1] 单元测试：验证输入框可以接受文本输入
-- [ ] T020 [US1] 单元测试：验证空关键词时搜索按钮禁用
+- [x] T018 [P] [US1] 单元测试：创建关键词输入组件的测试文件 tests/unit/keyword-input.component.spec.ts
+- [x] T019 [US1] 单元测试：验证输入框可以接受文本输入
+- [x] T020 [US1] 单元测试：验证空关键词时搜索按钮禁用
 
 #### 3.3 测试任务 - 搜索服务
 
-- [ ] T021 [P] [US1] 单元测试：创建文件搜索服务的测试文件 tests/unit/file-search.service.spec.ts
-- [ ] T022 [US1] 单元测试：验证搜索服务可以执行搜索
-- [ ] T023 [US1] 单元测试：验证搜索结果返回正确的文件列表
-- [ ] T024 [US1] 单元测试：验证关键词匹配逻辑正确
+- [x] T021 [P] [US1] 单元测试：创建文件搜索服务的测试文件 tests/unit/file-search.service.spec.ts
+- [x] T022 [US1] 单元测试：验证搜索服务可以执行搜索
+- [x] T023 [US1] 单元测试：验证搜索结果返回正确的文件列表
+- [x] T024 [US1] 单元测试：验证关键词匹配逻辑正确
 
 #### 3.4 测试任务 - 搜索结果列表
 
-- [ ] T025 [P] [US1] 单元测试：创建搜索结果列表组件的测试文件 tests/unit/search-result-list.component.spec.ts
-- [ ] T026 [US1] 单元测试：验证结果显示文件列表
-- [ ] T027 [US1] 单元测试：验证内容摘要高亮显示
+- [x] T025 [P] [US1] 单元测试：创建搜索结果列表组件的测试文件 tests/unit/search-result-list.component.spec.ts
+- [x] T026 [US1] 单元测试：验证结果显示文件列表
+- [x] T027 [US1] 单元测试：验证内容摘要高亮显示
 
 #### 3.5 测试任务 - 空状态和验证
 
-- [ ] T028 [P] [US1] 单元测试：验证空关键词提示功能
-- [ ] T029 [US1] 单元测试：验证空结果提示功能
+- [x] T028 [P] [US1] 单元测试：验证空关键词提示功能
+- [x] T029 [US1] 单元测试：验证空结果提示功能
 
 ### 用户故事 1 - 功能实现
 
 > **注意**：只有在对应的测试任务完成后才能开始实现
 
-- [ ] T030 [US1] 创建搜索对话框组件 src/renderer/app/features/search/search-dialog.component.ts
-- [ ] T031 [US1] 创建关键词输入组件（使用 tinyui 输入框组件）
-- [ ] T032 [US1] 实现文件搜索服务（主进程端）src/main/services/file-search.service.ts
-- [ ] T033 [US1] 实现文件内容读取和关键词匹配逻辑
-- [ ] T034 [US1] 实现搜索结果列表组件 src/renderer/app/features/search/search-result-list.component.ts
-- [ ] T035 [US1] 实现内容摘要高亮显示功能
-- [ ] T036 [US1] 实现空关键词验证和提示
-- [ ] T037 [US1] 添加搜索进度显示功能
-- [ ] T038 [US1] 添加搜索取消功能
-- [ ] T039 [US1] 添加空结果提示功能
+- [x] T030 [US1] 创建搜索对话框组件 src/renderer/app/features/search/search-dialog.component.ts
+- [x] T031 [US1] 创建关键词输入组件（使用 tinyui 输入框组件）
+- [x] T032 [US1] 实现文件搜索服务（主进程端）src/main/services/file-search.service.ts
+- [x] T033 [US1] 实现文件内容读取和关键词匹配逻辑
+- [x] T034 [US1] 实现搜索结果列表组件 src/renderer/app/features/search/search-result-list.component.ts
+- [x] T035 [US1] 实现内容摘要高亮显示功能
+- [x] T036 [US1] 实现空关键词验证和提示
+- [x] T037 [US1] 添加搜索进度显示功能
+- [x] T038 [US1] 添加搜索取消功能
+- [x] T039 [US1] 添加空结果提示功能
 
 ### 用户故事 1 - 集成测试
 
