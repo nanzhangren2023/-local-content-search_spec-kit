@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "mcp__welink-msg__send_welink_message"
+      "mcp__welink-msg__send_welink_message",
+      "Skill(tinyui)"
     ]
   }
 }

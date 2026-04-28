@@ -169,28 +169,28 @@ description: "任务列表模板用于功能实现"
 
 #### 5.1 测试任务 - 搜索历史模型
 
-- [ ] T054 [P] [US3] 单元测试：创建搜索历史数据模型的测试文件 tests/unit/search-history.model.spec.ts
-- [ ] T055 [US3] 单元测试：验证模型属性正确
+- [x] T054 [P] [US3] 单元测试：创建搜索历史数据模型的测试文件 tests/unit/search-history.model.spec.ts
+- [x] T055 [US3] 单元测试：验证模型属性正确
 
 #### 5.2 测试任务 - 搜索历史服务
 
-- [ ] T056 [P] [US3] 单元测试：创建搜索历史服务的测试文件 tests/unit/search-history.service.spec.ts
-- [ ] T057 [US3] 单元测试：验证历史记录可以保存
-- [ ] T058 [US3] 单元测试：验证历史记录可以正确加载
-- [ ] T059 [US3] 单元测试：验证历史记录按时间排序
+- [x] T056 [P] [US3] 单元测试：创建搜索历史服务的测试文件 tests/unit/search-history.service.spec.ts
+- [x] T057 [US3] 单元测试：验证历史记录可以保存
+- [x] T058 [US3] 单元测试：验证历史记录可以正确加载
+- [x] T059 [US3] 单元测试：验证历史记录按时间排序
 
 #### 5.3 测试任务 - 历史记录显示
 
-- [ ] T060 [P] [US3] 单元测试：创建历史记录列表组件的测试文件 tests/unit/search-history-list.component.spec.ts
-- [ ] T061 [US3] 单元测试：验证历史记录列表正确显示
-- [ ] T062 [US3] 单元测试：验证点击历史记录可以触发搜索
+- [x] T060 [P] [US3] 单元测试：创建历史记录列表组件的测试文件 tests/unit/search-history-list.component.spec.ts
+- [x] T061 [US3] 单元测试：验证历史记录列表正确显示
+- [x] T062 [US3] 单元测试：验证点击历史记录可以触发搜索
 
 ### 用户故事 3 - 功能实现
 
-- [ ] T063 [US3] 创建搜索历史数据模型 src/renderer/app/core/models/search-history.model.ts
-- [ ] T064 [US3] 实现搜索历史存储服务 src/renderer/app/core/services/search-history.service.ts
-- [ ] T065 [US3] 在搜索对话框中显示历史搜索关键词列表
-- [ ] T066 [US3] 实现点击历史记录自动填充搜索框并执行搜索
+- [x] T063 [US3] 创建搜索历史数据模型 src/renderer/app/core/models/search-history.model.ts
+- [x] T064 [US3] 实现搜索历史存储服务 src/renderer/app/core/services/search-history.service.ts
+- [x] T065 [US3] 在搜索对话框中显示历史搜索关键词列表
+- [x] T066 [US3] 实现点击历史记录自动填充搜索框并执行搜索
 
 ### 用户故事 3 - 集成测试
 
@@ -204,11 +204,11 @@ description: "任务列表模板用于功能实现"
 
 **目的**：影响多个用户故事的改进
 
-- [ ] T068 [P] 优化大型文件搜索性能（跳过超过 10MB 的文件）
-- [ ] T069 [P] 添加无权限访问文件夹的处理和日志记录
+- [x] T068 [P] 优化大型文件搜索性能（跳过超过 10MB 的文件）
+- [x] T069 [P] 添加无权限访问文件夹的处理和日志记录
 - [ ] T070 添加单元测试覆盖率达到 80%
 - [ ] T071 运行快速启动验证
-- [ ] T072 性能优化：确保搜索 1000 个文件不超过 30 秒
+- [x] T072 性能优化：确保搜索 1000 个文件不超过 30 秒
 
 ---
 

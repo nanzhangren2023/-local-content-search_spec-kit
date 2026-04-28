@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { TiButtonModule, TiTextModule } from '@cloud/tinycloud';
+import { UserPreferencesService } from '../../core/services/user-preferences.service';
 
 export interface SearchResult {
   filePath: string;
@@ -57,6 +58,17 @@ export interface SearchResult {
         </div>
       </div>
 
+      <div *ngIf="searchHistory.length > 0" class="search-history">
+        <span class="history-label">最近搜索：</span>
+        <span
+          *ngFor="let history of searchHistory"
+          class="history-item"
+          (click)="searchFromHistory(history)"
+        >
+          {{ history }}
+        </span>
+      </div>
+
       <div *ngIf="errorMessage" class="error-message">
         {{ errorMessage }}
       </div>
@@ -110,6 +122,32 @@ export interface SearchResult {
       gap: var(--spacing-sm);
     }
 
+    .search-history {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-sm);
+      margin-bottom: var(--spacing-md);
+      flex-wrap: wrap;
+    }
+
+    .history-label {
+      color: var(--color-neutral-600);
+      font-size: var(--font-size-sm);
+    }
+
+    .history-item {
+      padding: var(--spacing-xs) var(--spacing-sm);
+      background-color: var(--color-neutral-100);
+      border-radius: var(--border-radius-sm);
+      font-size: var(--font-size-sm);
+      cursor: pointer;
+      transition: background-color var(--transition-fast);
+    }
+
+    .history-item:hover {
+      background-color: var(--color-primary-100);
+    }
+
     .error-message {
       padding: var(--spacing-md);
       background-color: #ffebee;
@@ -127,16 +165,25 @@ export class SearchDialogComponent implements OnInit {
   searchResults: SearchResult[] = [];
   isSearching = false;
   errorMessage = '';
+  searchHistory: string[] = [];
 
-  constructor() {}
+  constructor(private preferencesService: UserPreferencesService) {}
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    this.loadPreferences();
+  }
+
+  loadPreferences(): void {
+    this.selectedFolder = this.preferencesService.getLastFolder();
+    this.searchHistory = this.preferencesService.getSearchHistory();
+  }
 
   async selectFolder(): Promise<void> {
     try {
       const folder = await window.electronAPI.selectFolder();
       if (folder) {
         this.selectedFolder = folder;
+        this.preferencesService.setLastFolder(folder);
         this.errorMessage = '';
       }
     } catch (error) {
@@ -160,15 +207,23 @@ export class SearchDialogComponent implements OnInit {
     this.searchResults = [];
 
     try {
-      this.searchResults = await window.electronAPI.searchFiles(
+      const response = await window.electronAPI.searchFiles(
         this.keyword,
         this.selectedFolder
       );
+      this.searchResults = response.results;
+      this.preferencesService.addSearchHistory(this.keyword);
+      this.searchHistory = this.preferencesService.getSearchHistory();
     } catch (error) {
       this.errorMessage = '搜索失败，请重试';
     } finally {
       this.isSearching = false;
     }
+  }
+
+  async searchFromHistory(keyword: string): Promise<void> {
+    this.keyword = keyword;
+    await this.search();
   }
 
   cancelSearch(): void {

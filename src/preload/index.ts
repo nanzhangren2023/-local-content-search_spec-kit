@@ -7,9 +7,14 @@ export interface SearchResult {
   lineNumber: number;
 }
 
+export interface SearchResponse {
+  results: SearchResult[];
+  skippedFiles: number;
+}
+
 const electronAPI = {
   selectFolder: (): Promise<string | null> => ipcRenderer.invoke('dialog:selectFolder'),
-  searchFiles: (keyword: string, folderPath: string): Promise<SearchResult[]> =>
+  searchFiles: (keyword: string, folderPath: string): Promise<SearchResponse> =>
     ipcRenderer.invoke('search:files', { keyword, folderPath })
 };
 
