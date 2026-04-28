@@ -129,27 +129,27 @@ description: "任务列表模板用于功能实现"
 
 #### 4.1 测试任务 - 文件夹选择
 
-- [ ] T041 [P] [US2] 单元测试：创建文件夹选择组件的测试文件 tests/unit/folder-selector.component.spec.ts
-- [ ] T042 [US2] 单元测试：验证文件夹选择对话框可以打开
-- [ ] T043 [US2] 单元测试：验证选中的文件夹路径正确传递
+- [x] T041 [P] [US2] 单元测试：创建文件夹选择组件的测试文件 tests/unit/folder-selector.component.spec.ts
+- [x] T042 [US2] 单元测试：验证文件夹选择对话框可以打开
+- [x] T043 [US2] 单元测试：验证选中的文件夹路径正确传递
 
 #### 4.2 测试任务 - 搜索范围限制
 
-- [ ] T044 [P] [US2] 单元测试：创建搜索范围限制服务的测试文件 tests/unit/search-scope.service.spec.ts
-- [ ] T045 [US2] 单元测试：验证搜索仅在指定文件夹范围内执行
-- [ ] T046 [US2] 单元测试：验证子文件夹被正确包含
+- [x] T044 [P] [US2] 单元测试：创建搜索范围限制服务的测试文件 tests/unit/search-scope.service.spec.ts
+- [x] T045 [US2] 单元测试：验证搜索仅在指定文件夹范围内执行
+- [x] T046 [US2] 单元测试：验证子文件夹被正确包含
 
 #### 4.3 测试任务 - 用户偏好设置
 
-- [ ] T047 [P] [US2] 单元测试：创建用户偏好设置服务的测试文件 tests/unit/user-preferences.service.spec.ts
-- [ ] T048 [US2] 单元测试：验证偏好设置可以保存和加载
+- [x] T047 [P] [US2] 单元测试：创建用户偏好设置服务的测试文件 tests/unit/user-preferences.service.spec.ts
+- [x] T048 [US2] 单元测试：验证偏好设置可以保存和加载
 
 ### 用户故事 2 - 功能实现
 
-- [ ] T049 [US2] 实现文件夹选择对话框（使用 Electron dialog API）
-- [ ] T050 [US2] 将选定的文件夹路径传递给搜索服务
-- [ ] T051 [US2] 修改搜索服务以限制搜索范围
-- [ ] T052 [US2] 添加用户偏好设置存储功能（JSON 配置文件）
+- [x] T049 [US2] 实现文件夹选择对话框（使用 Electron dialog API）
+- [x] T050 [US2] 将选定的文件夹路径传递给搜索服务
+- [x] T051 [US2] 修改搜索服务以限制搜索范围
+- [x] T052 [US2] 添加用户偏好设置存储功能（JSON 配置文件）
 
 ### 用户故事 2 - 集成测试
 
