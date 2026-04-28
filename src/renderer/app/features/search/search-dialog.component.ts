@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { FormsModule } from '@angular/forms';
+import { TiButtonModule, TiTextModule } from '@cloud/tinycloud';
 
 export interface SearchResult {
   filePath: string;
@@ -22,8 +23,9 @@ export interface SearchResult {
             [value]="selectedFolder"
             readonly
             placeholder="请选择搜索文件夹"
+            tiText
           />
-          <button (click)="selectFolder()">选择文件夹</button>
+          <button tiButton (click)="selectFolder()">选择文件夹</button>
         </div>
 
         <div class="keyword-input">
@@ -33,12 +35,13 @@ export interface SearchResult {
             [(ngModel)]="keyword"
             placeholder="请输入搜索关键词"
             [disabled]="isSearching"
+            tiText
           />
         </div>
 
         <div class="search-actions">
           <button
-            class="search-btn"
+            tiButton
             (click)="search()"
             [disabled]="!keyword || isSearching"
           >
@@ -46,7 +49,7 @@ export interface SearchResult {
           </button>
           <button
             *ngIf="isSearching"
-            class="cancel-btn"
+            tiButton
             (click)="cancelSearch()"
           >
             取消
@@ -102,39 +105,6 @@ export interface SearchResult {
       font-size: var(--font-size-base);
     }
 
-    .folder-selector button, .search-btn, .cancel-btn {
-      padding: var(--spacing-sm) var(--spacing-md);
-      border: none;
-      border-radius: var(--border-radius-sm);
-      font-size: var(--font-size-base);
-      transition: background-color var(--transition-fast);
-    }
-
-    .folder-selector button {
-      background-color: var(--color-neutral-200);
-      color: var(--color-neutral-800);
-    }
-
-    .search-btn {
-      background-color: var(--color-primary-500);
-      color: white;
-    }
-
-    .search-btn:hover:not(:disabled) {
-      background-color: var(--color-primary-600);
-    }
-
-    .search-btn:disabled {
-      background-color: var(--color-neutral-300);
-      cursor: not-allowed;
-    }
-
-    .cancel-btn {
-      background-color: var(--color-neutral-200);
-      color: var(--color-neutral-800);
-      margin-left: var(--spacing-sm);
-    }
-
     .search-actions {
       display: flex;
       gap: var(--spacing-sm);
@@ -147,7 +117,9 @@ export interface SearchResult {
       border-radius: var(--border-radius-sm);
       margin-bottom: var(--spacing-md);
     }
-  `]
+  `],
+  standalone: true,
+  imports: [FormsModule, TiButtonModule, TiTextModule]
 })
 export class SearchDialogComponent implements OnInit {
   keyword = '';
