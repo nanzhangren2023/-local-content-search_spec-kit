@@ -10,7 +10,7 @@
 ## 技术上下文
 
 **语言/版本**：TypeScript / ECMAScript 6+  
-**主要依赖**：Angular 17+, Electron 28+, tinyui 组件库  
+**主要依赖**：Angular 20+, Electron 28+, tinyui 组件库  
 **存储**：本地文件系统 + JSON 配置文件（用户偏好设置）  
 **测试**：Jest + Cypress  
 **目标平台**：Windows 桌面应用  

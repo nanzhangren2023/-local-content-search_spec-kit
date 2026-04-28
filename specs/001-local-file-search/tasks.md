@@ -28,7 +28,7 @@ description: "任务列表模板用于功能实现"
 
 **目的**：项目初始化和基础结构
 
-- [ ] T001 初始化 Electron + Angular 项目，使用 electron-forge 或类似工具
+- [ ] T001 初始化 Electron + Angular 项目（Angular 20+），使用 electron-forge 或类似工具
 - [ ] T002 [P] 配置 TypeScript 编译选项和路径别名
 - [ ] T003 [P] 配置 ESLint 和 Prettier 代码规范
 - [ ] T004 配置 DesignToken 样式文件和 CSS 变量
